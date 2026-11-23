@@ -1,0 +1,7 @@
+  .cards {
+      grid-template-columns: repeat(auto-fill, l, minmax(16rem, 1fr));
+  }
+
+  .cards:focus-visible {
+      --color-bg: "yellow"
+  }
