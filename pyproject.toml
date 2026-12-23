@@ -10,7 +10,9 @@ authors = [
     { name = "fodecoder", email = "166370031+fodecoder@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "psycopg>=3.3.9",
+]
 
 [project.scripts]
 pageone = "pageone:main"
@@ -21,5 +23,6 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "psycopg>=3.3.9",
     "pytest>=9.2.0",
 ]
